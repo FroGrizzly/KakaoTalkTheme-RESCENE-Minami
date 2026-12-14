@@ -1,13 +1,13 @@
 # KakaoTalk Theme Validation Report
 
 - **대상**: `rescene-minami.ktheme` (`ios-ktheme`)
-- **검사 시각**: 2026-12-14T07:50:40.293Z
+- **검사 시각**: 2026-12-14T08:40:36.341Z
 - **결과 요약**: 오류 0건 / 경고 0건 / 안내 4건 / 통과 89건
 
 ## 메타데이터
 - 이름: RESCENE MINAMI - 백화요란
 - ID: `com.kakao.talk.theme.resceneminami`
-- 버전: 1.0.17
+- 버전: 1.0.22
 - 제작자: FroGrizzly (KakaoTalk Theme Studio)
 
 ## 진단 상세
