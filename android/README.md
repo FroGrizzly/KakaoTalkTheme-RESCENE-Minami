@@ -1,7 +1,7 @@
 # RESCENE MINAMI - 백화요란 (Android KakaoTalk Theme)
 
 - Package ID: `com.kakao.talk.theme.resceneminami`
-- Version: `1.0.15` (versionCode `115`)
+- Version: `1.0.17` (versionCode `117`)
 - Author: FroGrizzly (KakaoTalk Theme Studio)
 
 ## 빌드 방법

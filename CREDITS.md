@@ -13,7 +13,8 @@
 
 | 테마 이미지 | 만든 방법 |
 | --- | --- |
-| 잠금 화면 배경 | OpenAI ImageGen으로 생성한 萬紫千紅 꽃 수묵담채(모란·동백·매화). 컨셉 아트의 여백과 마른 붓 표현을 참고했습니다. 글꼴은 쓰지 않았습니다. |
+| 잠금 화면 배경 | OpenAI ImageGen으로 생성한 옅은 연보라·살구색 꽃 담채화(모란·동백·매화). 앞서 같은 도구로 만든 萬紫千紅 꽃 수묵담채와 컨셉 아트의 여백·마른 붓 표현을 참고했습니다. 글꼴은 쓰지 않았습니다. |
+| 테마 아이콘·Android 앱 아이콘 | OpenAI ImageGen으로 생성한 먹빛 원상과 다홍 매화. 백화요란 컨셉 아트를 참고했습니다. |
 | 기본 프로필 이미지 | OpenAI ImageGen으로 생성한 먹빛 사람 실루엣과 매화. 특정 인물을 그린 것이 아닌 추상 아이콘입니다. |
 
 ## 코드로 그린 그래픽
@@ -24,7 +25,7 @@
 | 말풍선(기본·눌림, 꼬리·연속) | Codex가 Swift AppKit 베지어 경로로 그린 매화와 비백 테두리입니다. |
 | 암호 입력 표시(입력 전·입력 후) | Codex가 Swift AppKit과 Core Text로 그렸습니다. 입력 후 표시의 百·花·繚·亂 글자는 서체 [Yuji Boku](https://github.com/Kinutafontfactory/Yuji)(Copyright 2021 The Yuji Project Authors, [SIL Open Font License 1.1](https://github.com/google/fonts/blob/main/ofl/yujiboku/OFL.txt))로 렌더링한 이미지입니다. |
 | iOS 암호 키패드 눌림 표시 | 테마의 「南」 낙관을 빌드 코드로 그린 투명 PNG입니다. |
-| 친구·채팅 목록 배경(한지 결), 테마 아이콘·Android 앱 아이콘(원상과 「南」 낙관) | KakaoTalk Theme Studio 빌드 스크립트가 코드로 그린 그림입니다(Claude Code 작성). 글꼴은 쓰지 않았고, 「南」은 사각 획으로 직접 짰습니다. |
+| 친구·채팅 목록 배경(한지 결) | KakaoTalk Theme Studio 빌드 스크립트가 코드로 그린 그림입니다(Claude Code 작성). 글꼴은 쓰지 않았습니다. |
 | iOS 탭바 배경 | 완전 투명 PNG입니다. |
 
 - 미리보기와 Studio 프로젝트는 테마와 같은 자산을 사용합니다.

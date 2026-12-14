@@ -29,7 +29,7 @@
     <color name="theme_chatroom_input_bar_background_color">#FBF8F2</color>
     <color name="theme_chatroom_input_field_color">#EFE8DC</color>
     <color name="theme_chatroom_input_text_color">#1E1C1A</color>
-    <color name="theme_passcode_background_color">#FBEFE0</color>
+    <color name="theme_passcode_background_color">#FEF9F0</color>
     <color name="theme_passcode_color">#1E1C1A</color>
     <color name="theme_passcode_title_color">#1E1C1A</color>
     <color name="theme_passcode_keypad_color">#1E1C1A</color>
