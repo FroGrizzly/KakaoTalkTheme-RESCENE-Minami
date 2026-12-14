@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "name": "RESCENE MINAMI - 백화요란",
+  "summary": "한지 위 먹 붓글씨와 다홍 꽃, 서예·묵향을 담은 리센느 미나미 테마입니다. 대화방과 Android 시작 화면에는 「百花繚亂」 수묵화가, 잠금 화면에는 萬紫千紅 꽃 수묵담채가 나옵니다.",
+  "tags": ["RESCENE", "리센느", "미나미", "MINAMI", "백화요란", "百花繚亂", "서예", "수묵화", "한지", "라이트"],
+  "kthemePath": "ios/rescene-minami.ktheme",
+  "androidDir": "android",
+  "androidSplashPath": "android/app/src/main/theme/drawable-xxhdpi/theme_splash_image.png",
+  "previews": {
+    "icon": "previews/theme-icon.png",
+    "chat": "previews/chat-bg.jpg",
+    "passcode": "previews/passcode-bg.jpg",
+    "splash": "previews/splash-android.jpg"
+  },
+  "creditsPath": "CREDITS.md",
+  "visibility": "public"
+}
